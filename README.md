@@ -75,7 +75,7 @@ const me = {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://ekoobook.com/en/projects/pixlub">Pixlub</a></h3>
+      <h3><a href="https://pixlub.com">Pixlub</a></h3>
       A modern web-based image and video editing platform, focused on modular editing experiences and creative workflows.
       <br/><br/>
       <img src="https://skillicons.dev/icons?i=ts,go&theme=dark" alt="Typescript, GO"/>
